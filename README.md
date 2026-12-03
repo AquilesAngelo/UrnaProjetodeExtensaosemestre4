@@ -25,3 +25,7 @@ Menu **Mesário → Encerrar votação** (senha definida em `UrnaFrame.SENHA_MES
 
 ## AVISO
 Sem o firebase-chave.json, a urna roda em modo local, sem enviar dados à nuvem.
+
+## Material de apoio
+
+[Material Apoio Projeto de Extensão (vídeo)](https://youtu.be/M6SIEF0hm5k)
